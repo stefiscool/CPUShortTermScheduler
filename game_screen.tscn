@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://c4lhnbenhgxfb"]
+
+[ext_resource type="Script" uid="uid://ccywff3wmlwoa" path="res://game_screen.gd" id="1_xwjjp"]
+[ext_resource type="Script" uid="uid://d3f8qs23ww7mj" path="res://process_button.gd" id="2_norob"]
+
+[node name="GameScreen" type="Node2D" unique_id=1066147768]
+script = ExtResource("1_xwjjp")
+
+[node name="Labels" type="Node2D" parent="." unique_id=302740067]
+
+[node name="Label6" type="Label" parent="Labels" unique_id=469854064]
+offset_left = 40.0
+offset_top = 442.0
+offset_right = 210.0
+offset_bottom = 469.0
+text = "Gantt Chart"
+
+[node name="Label" type="Label" parent="Labels" unique_id=1250205472]
+offset_left = 115.0
+offset_top = 193.0
+offset_right = 268.0
+offset_bottom = 234.0
+text = "Ready Queue"
+
+[node name="Label5" type="Label" parent="Labels" unique_id=1774684609]
+offset_left = 467.0
+offset_top = 52.0
+offset_right = 671.0
+offset_bottom = 101.0
+text = "CPU Short Term Scheduler
+"
+
+[node name="TimeLabel" type="Label" parent="Labels" unique_id=1307341915]
+offset_left = 499.0
+offset_top = 81.0
+offset_right = 652.0
+offset_bottom = 130.0
+text = "Time Left: 
+"
+
+[node name="Label2" type="Label" parent="Labels" unique_id=964131341]
+offset_left = 411.0
+offset_top = 183.0
+offset_right = 455.0
+offset_bottom = 216.0
+text = "CPU"
+
+[node name="ColorRect2" type="ColorRect" parent="Labels/Label2" unique_id=489876983]
+layout_mode = 0
+offset_left = -80.0
+offset_top = 28.0
+offset_right = 152.0
+offset_bottom = 249.0
+color = Color(0.103743516, 0.10374353, 0.103743516, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Labels/Label2" unique_id=436392660]
+layout_mode = 0
+offset_left = -63.0
+offset_top = 106.0
+offset_right = 134.0
+offset_bottom = 151.0
+color = Color(0.16924527, 0.1692453, 0.16924527, 1)
+
+[node name="Label3" type="Label" parent="Labels" unique_id=1751772506]
+offset_left = 652.0
+offset_top = 198.0
+offset_right = 805.0
+offset_bottom = 239.0
+text = "Waiting Queue"
+
+[node name="Label4" type="Label" parent="Labels" unique_id=110851754]
+offset_left = 930.0
+offset_top = 197.0
+offset_right = 1083.0
+offset_bottom = 238.0
+text = "Terminated"
+
+[node name="ReadyQueue" type="VBoxContainer" parent="." unique_id=1989930454]
+offset_left = 13.0
+offset_top = 247.0
+offset_right = 312.0
+offset_bottom = 466.0
+
+[node name="ProcessButton" type="Button" parent="ReadyQueue" unique_id=1264625608]
+visible = false
+layout_mode = 2
+text = "Process"
+script = ExtResource("2_norob")
+processName = "IDE"
+processID = 0
+originalBurstTime = 4
+arrivalTime = 3
+
+[node name="ProcessButton2" type="Button" parent="ReadyQueue" unique_id=1836066394]
+visible = false
+layout_mode = 2
+text = "Process"
+script = ExtResource("2_norob")
+processName = "Terminal"
+originalBurstTime = 3
+arrivalTime = 9
+
+[node name="CPU" type="VBoxContainer" parent="." unique_id=1549772883]
+offset_left = 358.0
+offset_top = 296.0
+offset_right = 521.0
+offset_bottom = 345.0
+
+[node name="WaitingQueue" type="VBoxContainer" parent="." unique_id=166877801]
+offset_left = 554.0
+offset_top = 253.0
+offset_right = 853.0
+offset_bottom = 472.0
+
+[node name="Terminated" type="VBoxContainer" parent="." unique_id=995049315]
+offset_left = 855.0
+offset_top = 250.0
+offset_right = 1154.0
+offset_bottom = 469.0
+
+[node name="GanttChart" type="ColorRect" parent="." unique_id=261145785]
+offset_left = 31.0
+offset_top = 472.0
+offset_right = 1110.0
+offset_bottom = 600.0
+
+[node name="GanttChartTime" type="ColorRect" parent="GanttChart" unique_id=207720033]
+layout_mode = 0
+offset_top = 113.0
+offset_right = 1079.0
+offset_bottom = 128.0
+scale = Vector2(1e-05, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GanttChart" unique_id=1417538448]
+layout_mode = 0
+offset_right = 1077.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="GanttChart" unique_id=268438167]
+layout_mode = 0
+offset_top = 60.0
+offset_right = 1077.0
+offset_bottom = 100.0
+
+[node name="Timer" type="Timer" parent="." unique_id=1786222309]
+autostart = true
+
+[connection signal="pressed" from="ReadyQueue/ProcessButton" to="ReadyQueue/ProcessButton" method="_on_pressed"]
+[connection signal="pressed" from="ReadyQueue/ProcessButton2" to="ReadyQueue/ProcessButton2" method="_on_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

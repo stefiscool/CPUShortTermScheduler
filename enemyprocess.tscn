@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://j8svfbey8obd"]
+
+[ext_resource type="Script" uid="uid://dyoik2e4yljw3" path="res://enemyprocess.gd" id="1_oaqh0"]
+
+[node name="EnemyProcess" type="PanelContainer" unique_id=240567958]
+size_flags_horizontal = 3
+script = ExtResource("1_oaqh0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1083717485]
+layout_mode = 2
+color = Color(0.6378432, 0.6378432, 0.63784313, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1306179178]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
