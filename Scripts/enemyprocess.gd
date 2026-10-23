@@ -8,7 +8,6 @@ func _ready() -> void:
 	regex.compile("\\d+$")
 
 func _process(_delta: float) -> void:
-	$Label.text =str(node_number)
 	var result = regex.search(self.name)
 	if result:
 		node_number = result.get_string().to_int()

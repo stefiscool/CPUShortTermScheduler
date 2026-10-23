@@ -1,0 +1,414 @@
+[gd_scene format=3 uid="uid://bnm72dnmbsu87"]
+
+[ext_resource type="Script" uid="uid://i2rt1hhykjml" path="res://Scripts/game_over.gd" id="1_y26ei"]
+[ext_resource type="Script" uid="uid://ka135mgsbyjy" path="res://Scripts/h_box_container.gd" id="2_yxx3c"]
+[ext_resource type="Script" uid="uid://bnqul4v3te0y0" path="res://Scenes/opponent_h_box_container.gd" id="3_ek8ke"]
+
+[node name="GameOver" type="Node2D" unique_id=1816152253]
+script = ExtResource("1_y26ei")
+
+[node name="Label" type="Label" parent="." unique_id=1626562502]
+offset_left = 409.0
+offset_top = 34.0
+offset_right = 680.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 50
+text = "Game Over"
+
+[node name="Label7" type="Label" parent="." unique_id=1608562490]
+offset_left = 489.0
+offset_top = 542.0
+offset_right = 632.0
+offset_bottom = 611.0
+theme_override_font_sizes/font_size = 50
+text = "Draw"
+
+[node name="Label2" type="Label" parent="." unique_id=994552963]
+offset_left = 62.0
+offset_top = 164.0
+offset_right = 556.0
+offset_bottom = 233.0
+theme_override_font_sizes/font_size = 30
+text = "Process     WT    TAT    Completed? "
+
+[node name="Label5" type="Label" parent="." unique_id=759341068]
+offset_left = 670.0
+offset_top = 168.0
+offset_right = 1164.0
+offset_bottom = 237.0
+theme_override_font_sizes/font_size = 30
+text = "Process     WT    TAT    Completed? "
+
+[node name="Label6" type="Label" parent="." unique_id=742606459]
+offset_left = 166.0
+offset_top = 114.0
+offset_right = 1074.0
+offset_bottom = 183.0
+theme_override_font_sizes/font_size = 35
+text = "You                                                                     Opponent"
+
+[node name="Score" type="Label" parent="." unique_id=1366444001]
+offset_left = 128.0
+offset_top = 493.0
+offset_right = 342.0
+offset_bottom = 562.0
+theme_override_font_sizes/font_size = 30
+text = "Score: "
+
+[node name="Score2" type="Label" parent="." unique_id=1703681606]
+offset_left = 768.0
+offset_top = 488.0
+offset_right = 982.0
+offset_bottom = 557.0
+theme_override_font_sizes/font_size = 30
+text = "Score: "
+
+[node name="Label3" type="Label" parent="." unique_id=109295897]
+offset_left = 41.0
+offset_top = 409.0
+offset_right = 165.0
+offset_bottom = 496.0
+theme_override_font_sizes/font_size = 30
+text = "Average
+"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="." unique_id=422402821]
+offset_left = 221.0
+offset_top = 403.0
+offset_right = 345.0
+offset_bottom = 471.0
+
+[node name="Label2" type="Label" parent="HBoxContainer3" unique_id=1334662423]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="HBoxContainer3" unique_id=72152819]
+layout_mode = 2
+text = "3            "
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2000959737]
+offset_left = 66.0
+offset_top = 214.0
+offset_right = 373.0
+offset_bottom = 399.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1339121528]
+layout_mode = 2
+script = ExtResource("2_yxx3c")
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=287181691]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=649669936]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=31467518]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1453493553]
+layout_mode = 2
+text = "Yes"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer" unique_id=1038188940]
+layout_mode = 2
+script = ExtResource("2_yxx3c")
+id = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer2" unique_id=556554979]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer2" unique_id=1365733646]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer/HBoxContainer2" unique_id=1765260070]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer/HBoxContainer2" unique_id=1157682583]
+layout_mode = 2
+text = "Yes"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer" unique_id=340194648]
+layout_mode = 2
+script = ExtResource("2_yxx3c")
+id = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer3" unique_id=152100059]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer3" unique_id=1421759065]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer/HBoxContainer3" unique_id=1692857743]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer/HBoxContainer3" unique_id=880810349]
+layout_mode = 2
+text = "Yes"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer" unique_id=1975334633]
+layout_mode = 2
+script = ExtResource("2_yxx3c")
+id = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer4" unique_id=505222171]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer4" unique_id=1611224602]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer/HBoxContainer4" unique_id=2080972189]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer/HBoxContainer4" unique_id=470817216]
+layout_mode = 2
+text = "Yes"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer" unique_id=1157646930]
+layout_mode = 2
+script = ExtResource("2_yxx3c")
+id = 4
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer5" unique_id=1040101615]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer5" unique_id=469897]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer/HBoxContainer5" unique_id=333999061]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer/HBoxContainer5" unique_id=110506080]
+layout_mode = 2
+text = "Yes"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="VBoxContainer" unique_id=306360390]
+layout_mode = 2
+script = ExtResource("2_yxx3c")
+id = 5
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer6" unique_id=8040852]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer6" unique_id=157993711]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer/HBoxContainer6" unique_id=1483983021]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer/HBoxContainer6" unique_id=907925573]
+layout_mode = 2
+text = "Yes"
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="VBoxContainer" unique_id=1134119410]
+layout_mode = 2
+script = ExtResource("2_yxx3c")
+id = 6
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer7" unique_id=1157473417]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer7" unique_id=1458630194]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer/HBoxContainer7" unique_id=449627340]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer/HBoxContainer7" unique_id=2118358510]
+layout_mode = 2
+text = "Yes"
+
+[node name="Label4" type="Label" parent="." unique_id=1334208849]
+offset_left = 700.0
+offset_top = 409.0
+offset_right = 824.0
+offset_bottom = 496.0
+theme_override_font_sizes/font_size = 30
+text = "Average
+"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="." unique_id=895473775]
+offset_left = 852.0
+offset_top = 403.0
+offset_right = 1014.0
+offset_bottom = 471.0
+
+[node name="Label2" type="Label" parent="HBoxContainer4" unique_id=1659771631]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="HBoxContainer4" unique_id=1599406539]
+layout_mode = 2
+text = "3            "
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." unique_id=935004235]
+offset_left = 700.0
+offset_top = 214.0
+offset_right = 1007.0
+offset_bottom = 399.0
+
+[node name="OpponentHBoxContainer" type="HBoxContainer" parent="VBoxContainer2" unique_id=1009309014]
+layout_mode = 2
+script = ExtResource("3_ek8ke")
+
+[node name="Label" type="Label" parent="VBoxContainer2/OpponentHBoxContainer" unique_id=494103246]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer2/OpponentHBoxContainer" unique_id=852487268]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer2/OpponentHBoxContainer" unique_id=2008802726]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer2/OpponentHBoxContainer" unique_id=2105809925]
+layout_mode = 2
+text = "Yes"
+
+[node name="OpponentHBoxContainer2" type="HBoxContainer" parent="VBoxContainer2" unique_id=1428841116]
+layout_mode = 2
+script = ExtResource("3_ek8ke")
+id = 1
+
+[node name="Label" type="Label" parent="VBoxContainer2/OpponentHBoxContainer2" unique_id=1056461942]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer2/OpponentHBoxContainer2" unique_id=1747310886]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer2/OpponentHBoxContainer2" unique_id=190244489]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer2/OpponentHBoxContainer2" unique_id=958715071]
+layout_mode = 2
+text = "Yes"
+
+[node name="OpponentHBoxContainer3" type="HBoxContainer" parent="VBoxContainer2" unique_id=304211643]
+layout_mode = 2
+script = ExtResource("3_ek8ke")
+id = 2
+
+[node name="Label" type="Label" parent="VBoxContainer2/OpponentHBoxContainer3" unique_id=221608836]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer2/OpponentHBoxContainer3" unique_id=708458538]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer2/OpponentHBoxContainer3" unique_id=1830698240]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer2/OpponentHBoxContainer3" unique_id=1931359929]
+layout_mode = 2
+text = "Yes"
+
+[node name="OpponentHBoxContainer4" type="HBoxContainer" parent="VBoxContainer2" unique_id=1149918493]
+layout_mode = 2
+script = ExtResource("3_ek8ke")
+id = 3
+
+[node name="Label" type="Label" parent="VBoxContainer2/OpponentHBoxContainer4" unique_id=319862145]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer2/OpponentHBoxContainer4" unique_id=1414208294]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer2/OpponentHBoxContainer4" unique_id=697823987]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer2/OpponentHBoxContainer4" unique_id=1240174788]
+layout_mode = 2
+text = "Yes"
+
+[node name="OpponentHBoxContainer5" type="HBoxContainer" parent="VBoxContainer2" unique_id=543123782]
+layout_mode = 2
+script = ExtResource("3_ek8ke")
+id = 4
+
+[node name="Label" type="Label" parent="VBoxContainer2/OpponentHBoxContainer5" unique_id=1466675607]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer2/OpponentHBoxContainer5" unique_id=2054775667]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer2/OpponentHBoxContainer5" unique_id=62060042]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer2/OpponentHBoxContainer5" unique_id=1825079144]
+layout_mode = 2
+text = "Yes"
+
+[node name="OpponentHBoxContainer6" type="HBoxContainer" parent="VBoxContainer2" unique_id=1362660971]
+layout_mode = 2
+script = ExtResource("3_ek8ke")
+id = 5
+
+[node name="Label" type="Label" parent="VBoxContainer2/OpponentHBoxContainer6" unique_id=17747320]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer2/OpponentHBoxContainer6" unique_id=1750880580]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer2/OpponentHBoxContainer6" unique_id=1204567911]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer2/OpponentHBoxContainer6" unique_id=2015175856]
+layout_mode = 2
+text = "Yes"
+
+[node name="OpponentHBoxContainer7" type="HBoxContainer" parent="VBoxContainer2" unique_id=2054735057]
+layout_mode = 2
+script = ExtResource("3_ek8ke")
+id = 6
+
+[node name="Label" type="Label" parent="VBoxContainer2/OpponentHBoxContainer7" unique_id=419028200]
+layout_mode = 2
+text = "P1                               "
+
+[node name="Label2" type="Label" parent="VBoxContainer2/OpponentHBoxContainer7" unique_id=427734009]
+layout_mode = 2
+text = "3            "
+
+[node name="Label3" type="Label" parent="VBoxContainer2/OpponentHBoxContainer7" unique_id=448566875]
+layout_mode = 2
+text = "3            "
+
+[node name="Label4" type="Label" parent="VBoxContainer2/OpponentHBoxContainer7" unique_id=1828702017]
+layout_mode = 2
+text = "Yes"

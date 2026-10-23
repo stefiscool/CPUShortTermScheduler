@@ -87,3 +87,62 @@ static func generate_gantt_chart(processes: Array, gantt_size: int, algorithm: S
 				p_list[active_process_id]["completed"] = true
 				
 	return chart
+	
+## Calculates the Turnaround Time (TAT) for each process.
+## TAT = Completion Time - Arrival Time
+static func calculate_turnaround_time(processes: Array, chart: Array) -> Array:
+	var n = processes.size()
+	var tat = []
+	tat.resize(n)
+	
+	for i in range(n):
+		var completion_time = 0
+		# Search backwards through the chart to find the last time unit the process ran
+		for t in range(chart.size() - 1, -1, -1):
+			if chart[t] == i:
+				completion_time = t + 1
+				break
+		
+		var arrival = processes[i][1]
+		if completion_time == 0:
+			tat[i] = 0
+		else:
+			tat[i] = completion_time - arrival
+			
+	return tat
+
+## Calculates the Waiting Time (WT) for each process.
+## WT = Turnaround Time - Burst Time
+static func calculate_waiting_time(processes: Array, chart: Array) -> Array:
+	var n = processes.size()
+	var tat = calculate_turnaround_time(processes, chart)
+	var wt = []
+	wt.resize(n)
+	
+	for i in range(n):
+		var burst = processes[i][0]
+		wt[i] = max(0, tat[i] - burst)
+		
+	return wt
+
+## Calculates the Average Turnaround Time.
+static func calculate_average_turnaround_time(processes: Array, chart: Array) -> float:
+	var tat = calculate_turnaround_time(processes, chart)
+	if tat.size() == 0:
+		return 0.0
+	
+	var total = 0.0
+	for val in tat:
+		total += val
+	return total / tat.size()
+
+## Calculates the Average Waiting Time.
+static func calculate_average_waiting_time(processes: Array, chart: Array) -> float:
+	var wt = calculate_waiting_time(processes, chart)
+	if wt.size() == 0:
+		return 0.0
+		
+	var total = 0.0
+	for val in wt:
+		total += val
+	return total / wt.size()

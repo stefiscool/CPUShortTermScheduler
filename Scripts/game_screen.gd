@@ -1,13 +1,17 @@
 extends Node2D
-@onready var process = preload("res://process.tscn")
-@onready var enemyProcess = preload("res://enemyprocess.tscn")
-# Burst = 4, Arrival = 3, Priority = 0
+@onready var process = preload("res://Scenes/process.tscn")
+@onready var enemyProcess = preload("res://Scenes/enemyprocess.tscn")
+# Burst = 4, Arrival = 3, Priority = 0 StarveTime = 10
 @export var processes = [
-		[4, 3, 0],
-		[3, 9, 0]
+		[1, 3, 0, 10],
+		[3, 9, 0, 10]
 	]
 @export var algorithm = "fcfs"
 var gantt_chart = GanttGenerator.generate_gantt_chart(processes, int(Global.maxSeconds), algorithm)
+var tat_array = GanttGenerator.calculate_turnaround_time(processes, gantt_chart)
+var wt_array = GanttGenerator.calculate_waiting_time(processes, gantt_chart)
+var avg_tat = GanttGenerator.calculate_average_turnaround_time(processes, gantt_chart)
+var avg_wt = GanttGenerator.calculate_average_waiting_time(processes, gantt_chart)
 
 func _ready() -> void:
 	Global.makeArray = false
@@ -16,7 +20,12 @@ func _ready() -> void:
 	Global.maxSeconds = 15.0
 	print("Gantt Chart Output: ", gantt_chart)
 	Global.enemyProcessID = gantt_chart[0]
-	
+	Global.tatArray = tat_array
+	Global.wtArray = wt_array
+	Global.avgTat = avg_tat
+	Global.avgWt = avg_wt
+	$GanttChart/Label7.text = Global.playerName
+	$GanttChart/Label8.text = algorithm + " algorithm"
 	for child in $GanttChart/HBoxContainer.get_children():
 		child.queue_free()
 	for i in range(int(Global.maxSeconds)):
@@ -31,7 +40,7 @@ func _process(_delta: float) -> void:
 	if Global.seconds >= Global.maxSeconds:
 		Global.makeArray = true
 		await get_tree().create_timer(0.1).timeout
-		get_tree().change_scene_to_file("res://game_over.tscn")
+		get_tree().change_scene_to_file("res://Scenes/game_over.tscn")
 		
 func _on_timer_timeout() -> void:
 	Global.seconds += 1

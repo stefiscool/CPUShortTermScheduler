@@ -6,3 +6,10 @@ var seconds = 0.0
 var maxSeconds = 20.0
 var statArray = []
 var makeArray = false
+var playerName = "human"
+
+#for opponent
+var tatArray = []
+var wtArray = []
+var avgTat = 0.0
+var avgWt = 0.0
