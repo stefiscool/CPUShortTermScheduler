@@ -6,7 +6,9 @@ var seconds = 0.0
 var maxSeconds = 20.0
 var statArray = []
 var makeArray = false
-var playerName = "human"
+var playerName = "player"
+var algorithm = "fcfs"
+var diffTime = 1.0
 
 #for opponent
 var tatArray = []

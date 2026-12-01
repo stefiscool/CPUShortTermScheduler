@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://cr7mr0i4lykul"]
+
+[ext_resource type="Texture2D" uid="uid://bpa1v0i0jvxrq" path="res://restaurant.jpg" id="1_1ehe0"]
+[ext_resource type="Script" uid="uid://wjf6tqo7tql4" path="res://Scripts/algo_button.gd" id="2_ce3w2"]
+[ext_resource type="Script" uid="uid://p1p8jvmjmqt0" path="res://Scenes/text_edit.gd" id="3_ce3w2"]
+[ext_resource type="Texture2D" uid="uid://cd1b38gbccokq" path="res://roundrobin.jpg" id="3_n45e2"]
+[ext_resource type="Script" uid="uid://dtg6osyocn7no" path="res://Scenes/h_slider.gd" id="5_n45e2"]
+
+[node name="MainMenu" type="Node2D" unique_id=224458677]
+
+[node name="Restaurant" type="Sprite2D" parent="." unique_id=1602746833]
+position = Vector2(580, 332)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_1ehe0")
+
+[node name="Panel4" type="Panel" parent="." unique_id=40729584]
+offset_left = 46.0
+offset_top = 271.0
+offset_right = 1063.0
+offset_bottom = 601.0
+
+[node name="Panel" type="Panel" parent="." unique_id=787709620]
+offset_left = 94.0
+offset_top = 412.0
+offset_right = 1028.0
+offset_bottom = 591.0
+
+[node name="AlgoButton" type="Button" parent="Panel" unique_id=1970157348]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 80.0
+offset_right = 206.0
+offset_bottom = 156.0
+text = "fcfs"
+script = ExtResource("2_ce3w2")
+
+[node name="AlgoButtons" type="Button" parent="Panel" unique_id=568685961]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 85.0
+offset_right = 423.0
+offset_bottom = 161.0
+text = "sjf"
+script = ExtResource("2_ce3w2")
+
+[node name="AlgoButtong" type="Button" parent="Panel" unique_id=168583710]
+layout_mode = 0
+offset_left = 441.0
+offset_top = 81.0
+offset_right = 627.0
+offset_bottom = 157.0
+text = "priority"
+script = ExtResource("2_ce3w2")
+
+[node name="AlgoButtonf" type="Button" parent="Panel" unique_id=1648782506]
+layout_mode = 0
+offset_left = 664.0
+offset_top = 82.0
+offset_right = 850.0
+offset_bottom = 158.0
+text = "rr"
+script = ExtResource("2_ce3w2")
+
+[node name="Label" type="Label" parent="Panel" unique_id=1341104972]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 19.0
+offset_right = 872.0
+offset_bottom = 81.0
+text = "Welcome to Round Robin gourmet burgers and brews. You will work here, and compete against an algorithm. Which one do you want to compete with? (Round Robin is TQ 3)"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Panel2" type="Panel" parent="." unique_id=1166596584]
+offset_left = 133.0
+offset_top = 291.0
+offset_right = 505.0
+offset_bottom = 392.0
+
+[node name="Label" type="Label" parent="Panel2" unique_id=297455478]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 13.0
+offset_right = 343.0
+offset_bottom = 36.0
+text = "What is your name?"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="TextEdit" type="TextEdit" parent="Panel2" unique_id=101760399]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 44.0
+offset_right = 333.0
+offset_bottom = 79.0
+placeholder_text = "Enter name here"
+script = ExtResource("3_ce3w2")
+
+[node name="Panel3" type="Panel" parent="." unique_id=966816339]
+offset_left = 520.0
+offset_top = 295.0
+offset_right = 892.0
+offset_bottom = 396.0
+
+[node name="Label" type="Label" parent="Panel3" unique_id=1634884568]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 13.0
+offset_right = 343.0
+offset_bottom = 36.0
+text = "Difficulty"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="Panel3" unique_id=1654319768]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 68.0
+offset_right = 93.0
+offset_bottom = 91.0
+text = "Easy"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="Panel3" unique_id=1446681741]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 70.0
+offset_right = 366.0
+offset_bottom = 93.0
+text = "Hard"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Roundrobin" type="Sprite2D" parent="." unique_id=33055859]
+position = Vector2(851.00006, 533)
+scale = Vector2(0.08746602, 0.087713055)
+texture = ExtResource("3_n45e2")
+
+[node name="HSlider" type="HSlider" parent="." unique_id=1346508576]
+offset_left = 864.0
+offset_top = 358.0
+offset_right = 1182.0
+offset_bottom = 374.0
+rotation = -3.1415925
+min_value = 1.0
+max_value = 2.0
+step = 0.1
+value = 1.0
+script = ExtResource("5_n45e2")
+
+[connection signal="pressed" from="Panel/AlgoButton" to="Panel/AlgoButton" method="_on_pressed"]
+[connection signal="pressed" from="Panel/AlgoButtons" to="Panel/AlgoButtons" method="_on_pressed"]
+[connection signal="pressed" from="Panel/AlgoButtong" to="Panel/AlgoButtong" method="_on_pressed"]
+[connection signal="pressed" from="Panel/AlgoButtonf" to="Panel/AlgoButtonf" method="_on_pressed"]
+[connection signal="text_changed" from="Panel2/TextEdit" to="Panel2/TextEdit" method="_on_text_changed"]
+[connection signal="drag_ended" from="HSlider" to="HSlider" method="_on_drag_ended"]

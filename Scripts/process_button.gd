@@ -3,6 +3,7 @@ extends Button
 @export var processName = "Web Browser"
 @export var processID = 1
 @export var originalBurstTime = 2
+@export var priority = 0
 var burstTime = 2
 @export var arrivalTime = 0
 @export var starveTime = 10
@@ -26,7 +27,7 @@ func _process(_delta: float) -> void:
 		currentState = State.STARVED
 	if Global.seconds >= arrivalTime: 
 		visible = true
-	text = "P" + str(processID) + " " + str(processName) + " BT:" + str(burstTime) + " ST: " + str(starveTime)
+	text = "P" + str(processID) + " " + str(processName) + " BT:" + str(burstTime) + " ST: " + str(starveTime) + " PR: " + str(priority)
 	if burstTime <= 0:
 		currentState = State.TERMINATED
 		burstTime = 0

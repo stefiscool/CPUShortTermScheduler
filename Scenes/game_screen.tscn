@@ -2,24 +2,56 @@
 
 [ext_resource type="Script" uid="uid://ccywff3wmlwoa" path="res://Scripts/game_screen.gd" id="1_a68iv"]
 [ext_resource type="Script" uid="uid://d3f8qs23ww7mj" path="res://Scripts/process_button.gd" id="2_kuxdk"]
+[ext_resource type="Texture2D" uid="uid://d118jw14wvox8" path="res://clipboard.jpg" id="2_m7atg"]
+[ext_resource type="Texture2D" uid="uid://cu2c37sk2mjnp" path="res://oven.png" id="3_s5nq2"]
+[ext_resource type="Texture2D" uid="uid://ccl4nen3cf221" path="res://countertop.jpg" id="4_c6clx"]
+[ext_resource type="Texture2D" uid="uid://c0nc17hxu10r0" path="res://cashreg.png" id="5_ck8pe"]
 
 [node name="GameScreen" type="Node2D" unique_id=1066147768]
 script = ExtResource("1_a68iv")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=146869398]
+offset_left = -88.0
+offset_top = -50.0
+offset_right = 1267.0
+offset_bottom = 704.0
+
+[node name="Clipboard" type="Sprite2D" parent="." unique_id=2140534242]
+position = Vector2(158.62497, 298.5)
+scale = Vector2(0.562941, 0.377451)
+texture = ExtResource("2_m7atg")
+
+[node name="Oven" type="Sprite2D" parent="." unique_id=1855075306]
+position = Vector2(463.5, 287)
+scale = Vector2(0.6516246, 0.38628164)
+texture = ExtResource("3_s5nq2")
+
+[node name="Countertop" type="Sprite2D" parent="." unique_id=947323312]
+position = Vector2(730, 327.00003)
+scale = Vector2(0.41696757, 0.35198557)
+texture = ExtResource("4_c6clx")
+
+[node name="Cashreg" type="Sprite2D" parent="." unique_id=303828526]
+position = Vector2(980, 323)
+scale = Vector2(0.47123894, 0.5058824)
+texture = ExtResource("5_ck8pe")
+
 [node name="Labels" type="Node2D" parent="." unique_id=302740067]
 
 [node name="Label6" type="Label" parent="Labels" unique_id=469854064]
-offset_left = 35.0
-offset_top = 433.0
-offset_right = 205.0
-offset_bottom = 460.0
+offset_left = 32.0
+offset_top = 449.0
+offset_right = 202.0
+offset_bottom = 476.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Gantt Chart"
 
 [node name="Label" type="Label" parent="Labels" unique_id=1250205472]
-offset_left = 115.0
-offset_top = 193.0
-offset_right = 268.0
-offset_bottom = 234.0
+offset_left = 111.0
+offset_top = 141.0
+offset_right = 264.0
+offset_bottom = 182.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Ready Queue"
 
 [node name="Label5" type="Label" parent="Labels" unique_id=1774684609]
@@ -27,6 +59,7 @@ offset_left = 467.0
 offset_top = 52.0
 offset_right = 671.0
 offset_bottom = 101.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "CPU Short Term Scheduler
 "
 
@@ -35,51 +68,39 @@ offset_left = 499.0
 offset_top = 81.0
 offset_right = 652.0
 offset_bottom = 130.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Time Left: 
 "
 
 [node name="Label2" type="Label" parent="Labels" unique_id=964131341]
-offset_left = 411.0
-offset_top = 183.0
-offset_right = 455.0
-offset_bottom = 216.0
+offset_left = 443.0
+offset_top = 154.0
+offset_right = 487.0
+offset_bottom = 187.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "CPU"
 
-[node name="ColorRect2" type="ColorRect" parent="Labels/Label2" unique_id=489876983]
-layout_mode = 0
-offset_left = -80.0
-offset_top = 28.0
-offset_right = 152.0
-offset_bottom = 249.0
-color = Color(0.103743516, 0.10374353, 0.103743516, 1)
-
-[node name="ColorRect" type="ColorRect" parent="Labels/Label2" unique_id=436392660]
-layout_mode = 0
-offset_left = -63.0
-offset_top = 106.0
-offset_right = 134.0
-offset_bottom = 151.0
-color = Color(0.16924527, 0.1692453, 0.16924527, 1)
-
 [node name="Label3" type="Label" parent="Labels" unique_id=1751772506]
-offset_left = 652.0
-offset_top = 198.0
-offset_right = 805.0
-offset_bottom = 239.0
+offset_left = 670.0
+offset_top = 148.0
+offset_right = 823.0
+offset_bottom = 189.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Waiting Queue"
 
 [node name="Label4" type="Label" parent="Labels" unique_id=110851754]
-offset_left = 930.0
-offset_top = 197.0
-offset_right = 1083.0
-offset_bottom = 238.0
+offset_left = 937.0
+offset_top = 140.0
+offset_right = 1090.0
+offset_bottom = 181.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Terminated"
 
 [node name="ReadyQueue" type="VBoxContainer" parent="." unique_id=1989930454]
-offset_left = 22.0
-offset_top = 223.0
-offset_right = 321.0
-offset_bottom = 413.0
+offset_left = 45.0
+offset_top = 236.0
+offset_right = 344.0
+offset_bottom = 426.0
 
 [node name="ProcessButton" type="Button" parent="ReadyQueue" unique_id=1264625608]
 visible = false
@@ -88,7 +109,7 @@ text = "Process"
 script = ExtResource("2_kuxdk")
 processName = "IDE"
 processID = 0
-originalBurstTime = 1
+originalBurstTime = 3
 arrivalTime = 3
 
 [node name="ProcessButton2" type="Button" parent="ReadyQueue" unique_id=1836066394]
@@ -98,7 +119,40 @@ text = "Process"
 script = ExtResource("2_kuxdk")
 processName = "Terminal"
 originalBurstTime = 3
+priority = 3
 arrivalTime = 9
+
+[node name="ProcessButton3" type="Button" parent="ReadyQueue" unique_id=418364501]
+visible = false
+layout_mode = 2
+text = "Process"
+script = ExtResource("2_kuxdk")
+processName = "Game"
+processID = 2
+originalBurstTime = 5
+priority = 2
+arrivalTime = 1
+
+[node name="ProcessButton4" type="Button" parent="ReadyQueue" unique_id=788764630]
+visible = false
+layout_mode = 2
+text = "Process"
+script = ExtResource("2_kuxdk")
+processName = "Music"
+processID = 3
+priority = 1
+arrivalTime = 1
+
+[node name="ProcessButton5" type="Button" parent="ReadyQueue" unique_id=739050512]
+visible = false
+layout_mode = 2
+text = "Process"
+script = ExtResource("2_kuxdk")
+processName = "Video"
+processID = 4
+originalBurstTime = 4
+priority = 4
+arrivalTime = 10
 
 [node name="CPU" type="VBoxContainer" parent="." unique_id=1549772883]
 offset_left = 358.0
@@ -123,6 +177,7 @@ offset_left = 31.0
 offset_top = 472.0
 offset_right = 1110.0
 offset_bottom = 626.0
+color = Color(0.82606, 0.82606006, 0.82606, 1)
 
 [node name="GanttChartTime" type="ColorRect" parent="GanttChart" unique_id=207720033]
 layout_mode = 0
@@ -169,4 +224,7 @@ autostart = true
 
 [connection signal="pressed" from="ReadyQueue/ProcessButton" to="ReadyQueue/ProcessButton" method="_on_pressed"]
 [connection signal="pressed" from="ReadyQueue/ProcessButton2" to="ReadyQueue/ProcessButton2" method="_on_pressed"]
+[connection signal="pressed" from="ReadyQueue/ProcessButton3" to="ReadyQueue/ProcessButton3" method="_on_pressed"]
+[connection signal="pressed" from="ReadyQueue/ProcessButton4" to="ReadyQueue/ProcessButton4" method="_on_pressed"]
+[connection signal="pressed" from="ReadyQueue/ProcessButton5" to="ReadyQueue/ProcessButton5" method="_on_pressed"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -15,9 +15,7 @@ func _ready() -> void:
 		$Label7.text = "Defeat"
 	else:
 		$Label7.text = "Victory"
-func _on_button_pressed() -> void:
-	Global.statArray = []
-	get_tree().change_scene_to_file("res://game_screen.tscn")
+
 
 func get_column_average(column_index: int) -> float:
 	var total_rows = Global.statArray.size()

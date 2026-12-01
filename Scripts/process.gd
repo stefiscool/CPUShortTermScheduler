@@ -13,7 +13,7 @@ func _process(_delta: float) -> void:
 	if result:
 		node_number = result.get_string().to_int()
 		if node_number != 1:
-			node_number = (node_number/2)+1
+			node_number = (node_number/2)-1
 	if (node_number - 1) == int(Global.seconds):
 		if Global.currentProcessID != -1:
 			processID = Global.currentProcessID

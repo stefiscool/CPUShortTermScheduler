@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="CPU Scheduler"
-run/main_scene="uid://c4lhnbenhgxfb"
+run/main_scene="uid://cr7mr0i4lykul"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
